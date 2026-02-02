@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+   <name>ShareTicket</name>
+   <key>shareticket</key>
+   <state>stable</state>
+   <logo>https://raw.githubusercontent.com/mateusfelixdias/shareticket/main/shareticket.png</logo>
+   <description>
+      <short>
+         <en>Share Ticket button plugin for GLPI</en>
+         <fr>Plugin bouton de partage de ticket pour GLPI</fr>
+         <pt_BR>Plugin de botão de compartilhamento de ticket para GLPI</pt_BR>
+      </short>
+      <long>
+         <en>Adds a "Share" button on ticket pages that copies the ticket URL to clipboard for easy sharing.</en>
+         <fr>Ajoute un bouton "Partager" sur les pages de ticket qui copie l'URL du ticket dans le presse-papiers pour un partage facile.</fr>
+         <pt_BR>Adiciona um botão "Compartilhar" nas páginas de chamados que copia a URL do chamado para a área de transferência para fácil compartilhamento.</pt_BR>
+      </long>
+   </description>
+   <homepage>https://mateusf.com</homepage>
+   <download>https://github.com/mateusfelixdias/shareticket/releases</download>
+   <issues>https://github.com/mateusfelixdias/shareticket/issues</issues>
+   <readme>https://github.com/mateusfelixdias/shareticket/blob/main/README.md</readme>
+   <authors>
+      <author>Mateus Felipe Gonçalves</author>
+   </authors>
+   <versions>
+      <version>
+         <num>1.0.0</num>
+         <compatibility>~11.0.0</compatibility>
+      </version>
+   </versions>
+   <langs>
+      <lang>en_GB</lang>
+      <lang>fr_FR</lang>
+      <lang>pt_BR</lang>
+   </langs>
+   <license>MIT</license>
+   <tags>
+      <en>
+         <tag>ticket</tag>
+         <tag>share</tag>
+         <tag>clipboard</tag>
+         <tag>link</tag>
+      </en>
+      <fr>
+         <tag>ticket</tag>
+         <tag>partager</tag>
+         <tag>presse-papiers</tag>
+         <tag>lien</tag>
+      </fr>
+      <pt_BR>
+         <tag>chamado</tag>
+         <tag>compartilhar</tag>
+         <tag>área de transferência</tag>
+         <tag>link</tag>
+      </pt_BR>
+   </tags>
+</root>
